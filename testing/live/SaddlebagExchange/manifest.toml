@@ -1,0 +1,5 @@
+[plugin]
+repository = "https://github.com/ff14-advanced-market-search/SaddlebagExchangeMarketboardPlugin.git"
+commit = "aa3b5d6936fdd909b0ec041cbced8b51341b5139"
+owners = ["cohenaj194"]
+project_path = "SaddlebagExchange"
